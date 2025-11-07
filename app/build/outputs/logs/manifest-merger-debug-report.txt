@@ -1,0 +1,297 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:2:1-26:12
+INJECTED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:2:1-26:12
+INJECTED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:2:1-26:12
+INJECTED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:2:1-26:12
+MERGED from [androidx.databinding:viewbinding:8.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\832c4e9aaafd511625560ca093a45059\transformed\jetified-viewbinding-8.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\e3874969aac057a84c6fbbb884067649\transformed\material-1.13.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\a731ec0cbaf10ca4b27b12726c0c16f8\transformed\constraintlayout-2.2.1\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\52bac0e0fe4f01e9752c42c0f30c337a\transformed\jetified-appcompat-resources-1.7.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\1459e15122c88cea1d94101019e94bbb\transformed\appcompat-1.7.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\2840ae34baca50880e809660f9fec2b1\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\622f898314176bffa629128f1985bef4\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\e6c3f174b04dc5a5c5e01392d427c2b6\transformed\jetified-activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\e42f169c381786b33df91358333c2d6c\transformed\jetified-graphics-shapes-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\87e93da9d9777315de05315c27cb5a76\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\ec9f29e6699f3876152dae953cbb4610\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\17c945265356106242ded8dc16eddeff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\eff22feb5fae4091165df634763f8c73\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\6c9e3f1cd68e6f4f80a91073eeb3c369\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\20857880fba88bc8fa76cf408f37066d\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\348a7c0840fd0e40b218d55621f79eb2\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\251b44c17b75855b650f4b4608043052\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\6ec4d3ccc386df41cc030258e3967cc3\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\8aaf7d8db1c5abf6362c2255e1ade4b8\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\3ddee9fae2b2bddc919bb7231a03ce5b\transformed\jetified-core-ktx-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\89a7f611cfa2a316bdc1908c72401ece\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\adedd0fbfd997f349c4c225c105ed697\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\c8f89af7748aa36ea52c9eebffb80156\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\5df62674a6f9a5261ad195a0a887432c\transformed\dynamicanimation-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\832d81af874d060815bdeb71b081341b\transformed\recyclerview-1.2.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\cc8ecc62ceed54126ba727f56e055fa0\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\113ea389d9ef334df282ea47538ad673\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\6c3476c1b0f73f1138c86f91550b56d3\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\e1e198a53098cdc45c3b437af4fe4a26\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\1b4e7a773a1918336ff750c62e76c810\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\270681ec60250629af33b1f51af6bb95\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\af89cd6b8d9a70986c6da8cd392160f4\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\99a75998e63e3d0ef559ef81eeb3ac2e\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\b822353db11219b17c000350be7c37b1\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\ad62e2b5990c5c8a498aaf6ee3cb459b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\1f49b58f4d7d26e0e2d6171c0115c7db\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\b0dc74d19090c1106756091266e5ad70\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+	package
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:3:5-40
+		INJECTED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:2:11-69
+application
+ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:5:5-24:19
+INJECTED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:5:5-24:19
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\e3874969aac057a84c6fbbb884067649\transformed\material-1.13.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\e3874969aac057a84c6fbbb884067649\transformed\material-1.13.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\a731ec0cbaf10ca4b27b12726c0c16f8\transformed\constraintlayout-2.2.1\AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\a731ec0cbaf10ca4b27b12726c0c16f8\transformed\constraintlayout-2.2.1\AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\17c945265356106242ded8dc16eddeff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\17c945265356106242ded8dc16eddeff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\348a7c0840fd0e40b218d55621f79eb2\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\348a7c0840fd0e40b218d55621f79eb2\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\af89cd6b8d9a70986c6da8cd392160f4\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\af89cd6b8d9a70986c6da8cd392160f4\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\ad62e2b5990c5c8a498aaf6ee3cb459b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\ad62e2b5990c5c8a498aaf6ee3cb459b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:10:9-35
+	android:label
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:7:9-39
+	android:roundIcon
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:9:9-54
+	android:icon
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:8:9-43
+	android:allowBackup
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:11:9-65
+activity#com.example.myapplication.HomeActivity
+ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:12:9-50
+	android:name
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:12:19-47
+activity#com.example.myapplication.ResetPasswordActivity
+ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:13:9-59
+	android:name
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:13:19-56
+activity#com.example.myapplication.ForgotPasswordActivity
+ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:14:9-60
+	android:name
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:14:19-57
+activity#com.example.myapplication.RegisterActivity
+ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:15:9-54
+	android:name
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:15:19-51
+activity#com.example.myapplication.MainActivity
+ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:16:9-23:20
+	android:exported
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:18:13-36
+	android:name
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:17:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:19:13-22:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:20:17-69
+	android:name
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:20:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:21:17-77
+	android:name
+		ADDED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml:21:27-74
+uses-sdk
+INJECTED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\832c4e9aaafd511625560ca093a45059\transformed\jetified-viewbinding-8.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\832c4e9aaafd511625560ca093a45059\transformed\jetified-viewbinding-8.13.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\e3874969aac057a84c6fbbb884067649\transformed\material-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\e3874969aac057a84c6fbbb884067649\transformed\material-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\a731ec0cbaf10ca4b27b12726c0c16f8\transformed\constraintlayout-2.2.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\a731ec0cbaf10ca4b27b12726c0c16f8\transformed\constraintlayout-2.2.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\52bac0e0fe4f01e9752c42c0f30c337a\transformed\jetified-appcompat-resources-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\52bac0e0fe4f01e9752c42c0f30c337a\transformed\jetified-appcompat-resources-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\1459e15122c88cea1d94101019e94bbb\transformed\appcompat-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\1459e15122c88cea1d94101019e94bbb\transformed\appcompat-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\2840ae34baca50880e809660f9fec2b1\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\2840ae34baca50880e809660f9fec2b1\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\622f898314176bffa629128f1985bef4\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\622f898314176bffa629128f1985bef4\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\e6c3f174b04dc5a5c5e01392d427c2b6\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\e6c3f174b04dc5a5c5e01392d427c2b6\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\e42f169c381786b33df91358333c2d6c\transformed\jetified-graphics-shapes-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\e42f169c381786b33df91358333c2d6c\transformed\jetified-graphics-shapes-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\87e93da9d9777315de05315c27cb5a76\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\87e93da9d9777315de05315c27cb5a76\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\ec9f29e6699f3876152dae953cbb4610\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\ec9f29e6699f3876152dae953cbb4610\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\17c945265356106242ded8dc16eddeff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\17c945265356106242ded8dc16eddeff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\eff22feb5fae4091165df634763f8c73\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\eff22feb5fae4091165df634763f8c73\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\6c9e3f1cd68e6f4f80a91073eeb3c369\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\6c9e3f1cd68e6f4f80a91073eeb3c369\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\20857880fba88bc8fa76cf408f37066d\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\20857880fba88bc8fa76cf408f37066d\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\348a7c0840fd0e40b218d55621f79eb2\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\348a7c0840fd0e40b218d55621f79eb2\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\251b44c17b75855b650f4b4608043052\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\251b44c17b75855b650f4b4608043052\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\6ec4d3ccc386df41cc030258e3967cc3\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\6ec4d3ccc386df41cc030258e3967cc3\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\8aaf7d8db1c5abf6362c2255e1ade4b8\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\8aaf7d8db1c5abf6362c2255e1ade4b8\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\3ddee9fae2b2bddc919bb7231a03ce5b\transformed\jetified-core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\3ddee9fae2b2bddc919bb7231a03ce5b\transformed\jetified-core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\89a7f611cfa2a316bdc1908c72401ece\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\89a7f611cfa2a316bdc1908c72401ece\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\adedd0fbfd997f349c4c225c105ed697\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\adedd0fbfd997f349c4c225c105ed697\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\c8f89af7748aa36ea52c9eebffb80156\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\c8f89af7748aa36ea52c9eebffb80156\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\5df62674a6f9a5261ad195a0a887432c\transformed\dynamicanimation-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\5df62674a6f9a5261ad195a0a887432c\transformed\dynamicanimation-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\832d81af874d060815bdeb71b081341b\transformed\recyclerview-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\832d81af874d060815bdeb71b081341b\transformed\recyclerview-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\cc8ecc62ceed54126ba727f56e055fa0\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\cc8ecc62ceed54126ba727f56e055fa0\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\113ea389d9ef334df282ea47538ad673\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\113ea389d9ef334df282ea47538ad673\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\6c3476c1b0f73f1138c86f91550b56d3\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\6c3476c1b0f73f1138c86f91550b56d3\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\e1e198a53098cdc45c3b437af4fe4a26\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\e1e198a53098cdc45c3b437af4fe4a26\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\1b4e7a773a1918336ff750c62e76c810\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\1b4e7a773a1918336ff750c62e76c810\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\270681ec60250629af33b1f51af6bb95\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\270681ec60250629af33b1f51af6bb95\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\af89cd6b8d9a70986c6da8cd392160f4\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\af89cd6b8d9a70986c6da8cd392160f4\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\99a75998e63e3d0ef559ef81eeb3ac2e\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\99a75998e63e3d0ef559ef81eeb3ac2e\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\b822353db11219b17c000350be7c37b1\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\b822353db11219b17c000350be7c37b1\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\ad62e2b5990c5c8a498aaf6ee3cb459b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\ad62e2b5990c5c8a498aaf6ee3cb459b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\1f49b58f4d7d26e0e2d6171c0115c7db\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\1f49b58f4d7d26e0e2d6171c0115c7db\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\b0dc74d19090c1106756091266e5ad70\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\b0dc74d19090c1106756091266e5ad70\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Khawaja Nouman Ali\Desktop\android-login-app-master\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\17c945265356106242ded8dc16eddeff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\348a7c0840fd0e40b218d55621f79eb2\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\348a7c0840fd0e40b218d55621f79eb2\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\af89cd6b8d9a70986c6da8cd392160f4\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\af89cd6b8d9a70986c6da8cd392160f4\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\17c945265356106242ded8dc16eddeff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\17c945265356106242ded8dc16eddeff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\17c945265356106242ded8dc16eddeff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\17c945265356106242ded8dc16eddeff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\17c945265356106242ded8dc16eddeff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\17c945265356106242ded8dc16eddeff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\17c945265356106242ded8dc16eddeff\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\348a7c0840fd0e40b218d55621f79eb2\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\348a7c0840fd0e40b218d55621f79eb2\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\348a7c0840fd0e40b218d55621f79eb2\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+permission#com.example.myapplication.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.myapplication.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\31ea9dd214c8da23661dfe236100b2cf\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Khawaja Nouman Ali\.gradle\caches\9.0-milestone-1\transforms\f01393ee2906e703059975f23a112013\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92

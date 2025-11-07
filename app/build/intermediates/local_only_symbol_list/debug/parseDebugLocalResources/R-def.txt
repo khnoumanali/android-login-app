@@ -1,0 +1,28 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id confirmPassword
+id forgotLink
+id loginBtn
+id logoutBtn
+id newPassword
+id newUsername
+id nextBtn
+id outputMsg
+id password
+id registerBtn
+id registerLink
+id resetBtn
+id username
+id usernameOrEmail
+id welcome
+layout activity_forgot_password
+layout activity_home
+layout activity_main
+layout activity_register
+layout activity_reset_password
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.AppCompat.Light.NoActionBar
